@@ -25,7 +25,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
-    "@devcontainers/cli": "0.92.0",
+    "@devcontainers/cli": "0.93.0",
     "typescript": "7.1.2"
   }
 }
