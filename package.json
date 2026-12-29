@@ -1,0 +1,31 @@
+{
+  "name": "blind-vault",
+  "version": "0.1.0",
+  "description": "A zero-knowledge password vault that treats its own server as the enemy, with a public lab where anyone can attack it.",
+  "license": "MIT",
+  "author": "ADSLustosa",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "tools/*"
+  ],
+  "engines": {
+    "node": ">=26 <27",
+    "npm": ">=11"
+  },
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "biome check",
+    "lint:fix": "biome check --write",
+    "test": "npm run test --workspaces --if-present",
+    "test:env": "bash scripts/test-git-signing.sh",
+    "brand": "npm run build --workspace @blind-vault/brand",
+    "check": "npm run lint && npm run typecheck && npm test && npm run test:env"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@devcontainers/cli": "0.92.0",
+    "typescript": "7.1.2"
+  }
+}

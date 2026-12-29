@@ -1,0 +1,14 @@
+{
+  "name": "@blind-vault/brand",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.ts",
+    "test": "node --test",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12"
+  }
+}
