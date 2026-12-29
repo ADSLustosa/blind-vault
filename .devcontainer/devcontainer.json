@@ -1,0 +1,23 @@
+{
+  "name": "blind-vault",
+  "build": { "dockerfile": "Dockerfile" },
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "26",
+      "nodeGypDependencies": false
+    }
+  },
+  "remoteUser": "vscode",
+  "postCreateCommand": "npm ci && pre-commit install",
+  "postAttachCommand": "bash .devcontainer/setup-git-signing.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": ["biomejs.biome", "editorconfig.editorconfig"],
+      "settings": {
+        "editor.defaultFormatter": "biomejs.biome",
+        "editor.formatOnSave": true,
+        "js/ts.tsdk.path": "node_modules/typescript/lib"
+      }
+    }
+  }
+}
