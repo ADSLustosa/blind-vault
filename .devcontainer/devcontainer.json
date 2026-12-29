@@ -2,7 +2,7 @@
   "name": "blind-vault",
   "build": { "dockerfile": "Dockerfile" },
   "features": {
-    "ghcr.io/devcontainers/features/node:1": {
+    "ghcr.io/devcontainers/features/node:2": {
       "version": "26",
       "nodeGypDependencies": false
     }
